@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "decision-rag"
+version = "0.1.0"
+description = "Retrieval by navigation: a decision model walks a topic tree instead of a retriever scoring every passage (inspired by DecisionRAG)"
+readme = "README.md"
+license = "MIT"
+authors = [{ name = "Yadavi Thirwani" }]
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24", "scikit-learn>=1.3"]
+keywords = ["rag", "retrieval", "llm", "decision-models", "hierarchical-retrieval", "information-retrieval"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
